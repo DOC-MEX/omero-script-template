@@ -1,4 +1,4 @@
-# Understanding the Python template
+# Understanding the example template
 
 The template script runs in OMERO's script processor and reuses the authenticated session. It lists selected images or all images in selected datasets, avoiding duplicate image IDs.
 
@@ -75,4 +75,3 @@ The current script prints image IDs and names to the execution log and returns a
 
 For additional guidance, consult the [style guide](https://omero.readthedocs.io/en/stable/developers/scripts/style-guide.html).
 
-The [historical OMERO example-scripts repository](https://github.com/openmicroscopy/omero-example-scripts) is another useful reference for script organization and examples. Its declared compatibility is OMERO 4.4–5.0; review individual examples for Python 3 and OMERO 5.6 compatibility before reuse.
