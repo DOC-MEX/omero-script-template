@@ -52,3 +52,7 @@ After modifying your local script, update the existing copy in the corresponding
 Before installing or updating, the utility displays the OMERO environment, server paths, version (if identifiable from the release directory), source and destination, and asks for confirmation (`[y/N]`). Press Enter or type `n` to cancel.
 
 Updates replace the existing file without creating a backup. Only install scripts you trust, as they execute on the OMERO server.
+
+
+Documentation and references
+- [Understanding the example template](docs/template_structure.md): script structure, basic input parameters and outputs.ß
