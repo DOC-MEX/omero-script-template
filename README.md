@@ -55,4 +55,4 @@ Updates replace the existing file without creating a backup. Only install script
 
 
 Documentation and references
-- [Understanding the example template](docs/template_structure.md): script structure, basic input parameters and outputs.ß
+- [Understanding the example template](docs/template_structure.md): script structure, basic input parameters and outputs.
